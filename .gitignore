@@ -1,0 +1,83 @@
+# Build directories
+build/
+cmake-build-*/
+
+# C and C++
+*.o
+*.obj
+*.exe
+a.out
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Java
+*.class
+*.war
+*.ear
+target/
+.gradle/
+
+# JavaScript and Node.js
+node_modules/
+dist/
+.npm/
+.parcel-cache/
+.next/
+.nuxt/
+.vite/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Operating systems
+
+# Windows
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+.directory
+.Trash-*
